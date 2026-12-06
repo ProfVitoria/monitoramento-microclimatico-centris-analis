@@ -7,5 +7,6 @@ Repositório destinado à disponibilização dos dados experimentais e dos recur
 Informacoes sobre os dados: 
 
 - Leituras testes = foram mediçoes realizadas para analizar como o sensor se comportava, nessa fase varios testes foram realizados incluindo case 3D para acoplar o sensor, materias de canudos diferentes ( Sao dados nao utilizaveis ) 
-- Leituras 6 a 15 de abril de 2026 - Acompanhamos 2 larvas 
-- Leituras 29/10 a 05/11 - Acompanhamento de 1 larva na fase de pupa ( analisado so final do ciclo) - Todas as larvas emergiram ao final do teste 
+- Leituras 6 a 15 de abril de 2026 - Acompanhamos 2 larvas fase inicial ate pupa
+- Leituras 29/10 a 05/11/2026 - Acompanhamento de uma larva ja na fase de pupa ( analisado so final do ciclo) - Todas as larvas emergiram ao final do teste
+- leituras 19/11 a 03/12 - Acompanhamento de 2 larvas fase inicial
